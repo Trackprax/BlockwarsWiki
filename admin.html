@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Blockwars Wiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">BLOCKWARS WIKI</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="guides.html" class="nav-link">GUIDES</a>
+                    <a href="items.html" class="nav-link">ITEMS</a>
+                    <a href="admin.html" class="nav-link admin-link active">⚙️ CUSTOMIZE</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="admin-container">
+                <h2 class="admin-title">🔧 ADMIN PANEL - Edit Your Wiki</h2>
+                <p class="admin-subtitle">Only you can see this. Edit pages, add images, and customize everything.</p>
+
+                <!-- Tabs for different sections -->
+                <div class="admin-tabs">
+                    <button class="admin-tab active" onclick="switchAdminTab('pages')">📄 Pages</button>
+                    <button class="admin-tab" onclick="switchAdminTab('cards')">🎴 Cards</button>
+                    <button class="admin-tab" onclick="switchAdminTab('images')">🖼️ Images</button>
+                </div>
+
+                <!-- Pages Editor Tab -->
+                <div id="pages-tab" class="admin-tab-content active">
+                    <h3>Edit Wiki Pages</h3>
+                    
+                    <div class="page-selector">
+                        <label>Select a page to edit:</label>
+                        <select id="pageSelect" onchange="loadPageForEdit()">
+                            <option value="">-- Choose a page --</option>
+                            <option value="getting-started">Getting Started</option>
+                            <option value="controls">Controls</option>
+                            <option value="tips-tricks">Tips & Tricks</option>
+                            <option value="weapons">Weapons</option>
+                            <option value="armor">Armor</option>
+                            <option value="kits">Kits</option>
+                            <option value="maps">Maps</option>
+                            <option value="ore-locations">Ore Locations</option>
+                            <option value="team-play">Team Play</option>
+                            <option value="guides">Guides</option>
+                            <option value="items">Items</option>
+                        </select>
+                    </div>
+
+                    <div id="page-editor" class="page-editor hidden">
+                        <div class="editor-field">
+                            <label for="pageTitle">Page Title:</label>
+                            <input type="text" id="pageTitle" placeholder="Enter page title">
+                        </div>
+
+                        <div class="editor-field">
+                            <label for="pageContent">Page Content:</label>
+                            <textarea id="pageContent" placeholder="Enter page content (you can use basic formatting)"></textarea>
+                            <small>💡 Tip: You can add hyperlinks like this: [Link Text](https://example.com)</small>
+                        </div>
+
+                        <div class="editor-field">
+                            <label for="pageImage">Page Image URL:</label>
+                            <input type="text" id="pageImage" placeholder="https://example.com/image.jpg">
+                        </div>
+
+                        <button class="btn btn-primary" onclick="savePage()">💾 Save Page</button>
+                        <span id="save-message" class="save-message"></span>
+                    </div>
+                </div>
+
+                <!-- Cards Editor Tab -->
+                <div id="cards-tab" class="admin-tab-content">
+                    <h3>Create Interactive Cards</h3>
+                    <p>Cards are clickable items that redirect people. Perfect for navigation!</p>
+
+                    <div class="editor-field">
+                        <label for="cardTitle">Card Title:</label>
+                        <input type="text" id="cardTitle" placeholder="e.g., Getting Started">
+                    </div>
+
+                    <div class="editor-field">
+                        <label for="cardIcon">Card Icon (emoji):</label>
+                        <input type="text" id="cardIcon" placeholder="e.g., 🎮" maxlength="2">
+                    </div>
+
+                    <div class="editor-field">
+                        <label for="cardDescription">Card Description:</label>
+                        <input type="text" id="cardDescription" placeholder="Short description of the card">
+                    </div>
+
+                    <div class="editor-field">
+                        <label for="cardLink">Where should it link to?</label>
+                        <select id="cardLink">
+                            <option value="getting-started">Getting Started</option>
+                            <option value="controls">Controls</option>
+                            <option value="tips-tricks">Tips & Tricks</option>
+                            <option value="weapons">Weapons</option>
+                            <option value="armor">Armor</option>
+                            <option value="kits">Kits</option>
+                            <option value="maps">Maps</option>
+                            <option value="ore-locations">Ore Locations</option>
+                            <option value="team-play">Team Play</option>
+                            <option value="guides">Guides</option>
+                            <option value="items">Items</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="addCard()">➕ Add Card</button>
+
+                    <h4 style="margin-top: 30px;">Your Cards:</h4>
+                    <div id="cards-list" class="cards-list"></div>
+                </div>
+
+                <!-- Images Tab -->
+                <div id="images-tab" class="admin-tab-content">
+                    <h3>Manage Images</h3>
+                    <p>Upload images to use throughout your wiki.</p>
+
+                    <div class="editor-field">
+                        <label for="imageFile">Upload Image:</label>
+                        <input type="file" id="imageFile" accept="image/*">
+                        <small>📸 Supported: JPG, PNG, GIF, WebP (Max 5MB)</small>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="uploadImage()">📤 Upload Image</button>
+                    <span id="upload-message" class="save-message"></span>
+
+                    <h4 style="margin-top: 30px;">Your Images:</h4>
+                    <div id="images-gallery" class="images-gallery"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Blockwars Wiki - Admin Panel</p>
+        </footer>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>

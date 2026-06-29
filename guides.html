@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guides - Blockwars Wiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">BLOCKWARS WIKI</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="guides.html" class="nav-link active">GUIDES</a>
+                    <a href="items.html" class="nav-link">ITEMS</a>
+                    <a href="admin.html" class="nav-link admin-link">⚙️ CUSTOMIZE</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">GAMEPLAY</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#getting-started" onclick="loadPage('getting-started')">Getting Started</a></li>
+                            <li><a href="#controls" onclick="loadPage('controls')">Controls</a></li>
+                            <li><a href="#tips-tricks" onclick="loadPage('tips-tricks')">Tips & Tricks</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">ITEMS & KITS</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#weapons" onclick="loadPage('weapons')">Weapons</a></li>
+                            <li><a href="#armor" onclick="loadPage('armor')">Armor</a></li>
+                            <li><a href="#kits" onclick="loadPage('kits')">Kits</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">MAP INFO</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#maps" onclick="loadPage('maps')">Maps</a></li>
+                            <li><a href="#ore-locations" onclick="loadPage('ore-locations')">Ore Locations</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">TEAM INFO</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#team-play" onclick="loadPage('team-play')">Team Play</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div id="page-content">
+                        <h2>Guides & Strategies</h2>
+                        <p>Strategies, tutorials and tips written by the community.</p>
+                        
+                        <h3 style="color: #ff0000; margin-top: 30px; margin-bottom: 20px;">BEGINNER GUIDES</h3>
+                        <div class="cards-container">
+                            <div class="card" onclick="loadPage('getting-started')">
+                                <div class="card-icon">🎮</div>
+                                <h3>GETTING STARTED</h3>
+                                <p>Your first match and controls</p>
+                            </div>
+                            <div class="card" onclick="loadPage('controls')">
+                                <div class="card-icon">⌨️</div>
+                                <h3>SURVIVAL BASICS</h3>
+                                <p>Stay alive in the early game</p>
+                            </div>
+                            <div class="card" onclick="loadPage('team-play')">
+                                <div class="card-icon">🛡️</div>
+                                <h3>TEAM PLAY</h3>
+                                <p>Coordinate with your squad</p>
+                            </div>
+                        </div>
+
+                        <h3 style="color: #ff0000; margin-top: 50px; margin-bottom: 20px;">ADVANCED TACTICS</h3>
+                        <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                            <tr style="border-bottom: 2px solid #ff0000;">
+                                <th style="text-align: left; padding: 10px; color: #ff0000;">TACTIC</th>
+                                <th style="text-align: left; padding: 10px; color: #ff0000;">DIFFICULTY</th>
+                                <th style="text-align: left; padding: 10px; color: #ff0000;">DESCRIPTION</th>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #333;">
+                                <td style="padding: 15px;">Block Rushing</td>
+                                <td style="padding: 15px; color: #ff3333;">HARD</td>
+                                <td style="padding: 15px;">Rapidly place blocks to reach the enemy base</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #333;">
+                                <td style="padding: 15px;">Trap Laying</td>
+                                <td style="padding: 15px; color: #ffaa00;">MEDIUM</td>
+                                <td style="padding: 15px;">Set explosive traps in corridors</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 15px;">Sky Bridge</td>
+                                <td style="padding: 15px; color: #00ff00;">EXPERT</td>
+                                <td style="padding: 15px;">Build above enemy defenses</td>
+                            </tr>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Blockwars Wiki - Community encyclopedia</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

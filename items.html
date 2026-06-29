@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Items - Blockwars Wiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">BLOCKWARS WIKI</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="guides.html" class="nav-link">GUIDES</a>
+                    <a href="items.html" class="nav-link active">ITEMS</a>
+                    <a href="admin.html" class="nav-link admin-link">⚙️ CUSTOMIZE</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">GAMEPLAY</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#getting-started" onclick="loadPage('getting-started')">Getting Started</a></li>
+                            <li><a href="#controls" onclick="loadPage('controls')">Controls</a></li>
+                            <li><a href="#tips-tricks" onclick="loadPage('tips-tricks')">Tips & Tricks</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">ITEMS & KITS</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#weapons" onclick="loadPage('weapons')">Weapons</a></li>
+                            <li><a href="#armor" onclick="loadPage('armor')">Armor</a></li>
+                            <li><a href="#kits" onclick="loadPage('kits')">Kits</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">MAP INFO</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#maps" onclick="loadPage('maps')">Maps</a></li>
+                            <li><a href="#ore-locations" onclick="loadPage('ore-locations')">Ore Locations</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">TEAM INFO</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#team-play" onclick="loadPage('team-play')">Team Play</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div id="page-content">
+                        <h2>Items & Equipment</h2>
+                        <p>All items, weapons, armor, and kits available in Blockwars.</p>
+                        
+                        <h3 style="color: #ff0000; margin-top: 30px; margin-bottom: 20px;">WEAPONS</h3>
+                        <div class="cards-container">
+                            <div class="card" onclick="loadPage('weapons')">
+                                <div class="card-icon">⚔️</div>
+                                <h3>SWORDS</h3>
+                                <p>Melee combat weapons</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">🏹</div>
+                                <h3>BOWS</h3>
+                                <p>Ranged attack weapons</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">💣</div>
+                                <h3>EXPLOSIVES</h3>
+                                <p>Area damage weapons</p>
+                            </div>
+                        </div>
+
+                        <h3 style="color: #ff0000; margin-top: 50px; margin-bottom: 20px;">ARMOR & PROTECTION</h3>
+                        <div class="cards-container">
+                            <div class="card" onclick="loadPage('armor')">
+                                <div class="card-icon">🛡️</div>
+                                <h3>ARMOR SETS</h3>
+                                <p>Full protection loadouts</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">⚡</div>
+                                <h3>HELMETS</h3>
+                                <p>Head protection</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">👟</div>
+                                <h3>BOOTS</h3>
+                                <p>Mobility enhancement</p>
+                            </div>
+                        </div>
+
+                        <h3 style="color: #ff0000; margin-top: 50px; margin-bottom: 20px;">KITS</h3>
+                        <div class="cards-container">
+                            <div class="card" onclick="loadPage('kits')">
+                                <div class="card-icon">📦</div>
+                                <h3>STARTER KIT</h3>
+                                <p>Balanced beginner loadout</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">🔥</div>
+                                <h3>BERSERKER</h3>
+                                <p>Heavy damage focused</p>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon">👻</div>
+                                <h3>NINJA</h3>
+                                <p>Speed and agility focused</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Blockwars Wiki - Community encyclopedia</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

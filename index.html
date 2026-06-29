@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockwars Wiki - The Fanmade Wiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">BLOCKWARS WIKI</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">HOME</a>
+                    <a href="guides.html" class="nav-link">GUIDES</a>
+                    <a href="items.html" class="nav-link">ITEMS</a>
+                    <a href="admin.html" class="nav-link admin-link">⚙️ CUSTOMIZE</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <div class="hero">
+                <h2 class="hero-title">BLOCKWARS WIKI</h2>
+                <p class="hero-subtitle">The Fanmade Wiki</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Search the wiki..." id="searchInput" class="search-input">
+                    <button class="search-btn">GO</button>
+                </div>
+            </div>
+
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">GAMEPLAY</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#getting-started" onclick="loadPage('getting-started')">Getting Started</a></li>
+                            <li><a href="#controls" onclick="loadPage('controls')">Controls</a></li>
+                            <li><a href="#tips-tricks" onclick="loadPage('tips-tricks')">Tips & Tricks</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">ITEMS & KITS</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#weapons" onclick="loadPage('weapons')">Weapons</a></li>
+                            <li><a href="#armor" onclick="loadPage('armor')">Armor</a></li>
+                            <li><a href="#kits" onclick="loadPage('kits')">Kits</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">MAP INFO</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#maps" onclick="loadPage('maps')">Maps</a></li>
+                            <li><a href="#ore-locations" onclick="loadPage('ore-locations')">Ore Locations</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">TEAM INFO</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#team-play" onclick="loadPage('team-play')">Team Play</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <section class="content">
+                    <div id="page-content">
+                        <h2>Welcome to Blockwars Wiki</h2>
+                        <p>This is your fanmade wiki for Blockwars. Navigate using the menu on the left or customize content from the admin panel.</p>
+                        
+                        <div class="cards-container">
+                            <div class="card" onclick="loadPage('getting-started')">
+                                <div class="card-icon">🎮</div>
+                                <h3>GETTING STARTED</h3>
+                                <p>Your first match and controls</p>
+                            </div>
+                            <div class="card" onclick="loadPage('team-play')">
+                                <div class="card-icon">🛡️</div>
+                                <h3>TEAM PLAY</h3>
+                                <p>Coordinate with your squad</p>
+                            </div>
+                            <div class="card" onclick="loadPage('weapons')">
+                                <div class="card-icon">⚔️</div>
+                                <h3>WEAPONS</h3>
+                                <p>Explore all available weapons</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Blockwars Wiki - Community encyclopedia</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
